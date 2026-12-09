@@ -1,0 +1,11 @@
+# Secrets（絶対にコミットしない）
+.dev.vars
+.env
+*.env
+
+# Cloudflare Wrangler
+.wrangler/
+node_modules/
+
+# OS / editor
+.DS_Store

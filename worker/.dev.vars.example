@@ -1,0 +1,5 @@
+# ローカル開発用（npx wrangler dev）。このファイルを .dev.vars にコピーして値を入れる。
+# .dev.vars は .gitignore 済み。絶対にコミットしないこと。
+GEMINI_API_KEY=your-google-ai-studio-api-key
+APP_CLIENT_TOKEN=generate-a-random-string-here
+ALLOWED_ORIGIN=http://localhost:8000

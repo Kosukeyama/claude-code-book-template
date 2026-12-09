@@ -1,0 +1,2165 @@
+{
+  "schema_version": 1,
+  "description": "観測アクション（形質）の定義と、種ごとの条件付き確率 P(観測結果 | 種)。各ベクトルの和は 1。図鑑の典型形質に観測ノイズを加えた PoC 用の主観確率。",
+  "observation_noise": 0.08,
+  "actions": [
+    {
+      "id": "flower_color",
+      "label": "花の色",
+      "part": "flower",
+      "capture_mode": "overview",
+      "target_pitch_deg": [
+        -80,
+        -10
+      ],
+      "cost": 0.1,
+      "instruction": "花がよく見えるように、上から花を枠に収めてください",
+      "question": "花の色はどれに近いですか？",
+      "outcomes": [
+        {
+          "id": "yellow",
+          "label": "黄色"
+        },
+        {
+          "id": "white",
+          "label": "白色"
+        },
+        {
+          "id": "blue_violet",
+          "label": "青〜青紫"
+        },
+        {
+          "id": "purple_pink",
+          "label": "紫〜紅紫・ピンク・赤"
+        },
+        {
+          "id": "green_inconspicuous",
+          "label": "緑色・褐色など目立たない"
+        }
+      ]
+    },
+    {
+      "id": "flower_structure",
+      "label": "花のつくり",
+      "part": "flower",
+      "capture_mode": "macro",
+      "target_pitch_deg": null,
+      "cost": 0.2,
+      "instruction": "1つの花（花の集まり）に数 cm まで近づいて、形がわかるように映してください",
+      "question": "花のつくりはどれに近いですか？",
+      "outcomes": [
+        {
+          "id": "composite_head",
+          "label": "たくさんの細い花びらが円く集まる（タンポポ・キク型）"
+        },
+        {
+          "id": "radial_4_5",
+          "label": "同じ形の花びらが4〜5枚、放射状に並ぶ"
+        },
+        {
+          "id": "bilateral",
+          "label": "左右対称（唇形・蝶形・ツユクサ型など）"
+        },
+        {
+          "id": "dense_cluster",
+          "label": "ごく小さな花が穂・球・傘状に密集する"
+        },
+        {
+          "id": "reduced_or_bracts",
+          "label": "花びらがない／目立たない（白いのは苞など）"
+        }
+      ]
+    },
+    {
+      "id": "involucre_reflexed",
+      "label": "総苞（花の付け根）の反り返り",
+      "part": "flower",
+      "capture_mode": "macro",
+      "target_pitch_deg": [
+        -30,
+        45
+      ],
+      "cost": 0.3,
+      "instruction": "花の真横〜少し下から、花の付け根の緑色の部分（総苞）に近づいてください",
+      "question": "花のすぐ下の緑色の葉のような部分（総苞片）はどうなっていますか？",
+      "outcomes": [
+        {
+          "id": "reflexed",
+          "label": "外側が下向きに反り返っている"
+        },
+        {
+          "id": "appressed",
+          "label": "反り返らず、花に沿ってぴったり付いている"
+        },
+        {
+          "id": "not_applicable",
+          "label": "タンポポ・キク型の花ではない／該当しない"
+        }
+      ]
+    },
+    {
+      "id": "growth_habit",
+      "label": "草姿（生え方）",
+      "part": "whole",
+      "capture_mode": "overview",
+      "target_pitch_deg": [
+        -75,
+        -15
+      ],
+      "cost": 0.1,
+      "instruction": "少し離れて、植物全体の生え方がわかるように上から映してください",
+      "question": "植物全体の生え方はどれに近いですか？",
+      "outcomes": [
+        {
+          "id": "rosette",
+          "label": "地面に放射状に葉を広げる（ロゼット）"
+        },
+        {
+          "id": "erect",
+          "label": "茎が立ち上がる"
+        },
+        {
+          "id": "creeping",
+          "label": "地面を這って広がる"
+        },
+        {
+          "id": "climbing",
+          "label": "つる性（巻きひげなどで絡みつく）"
+        }
+      ]
+    },
+    {
+      "id": "leaf_shape",
+      "label": "葉の形",
+      "part": "leaf",
+      "capture_mode": "overview",
+      "target_pitch_deg": [
+        -85,
+        -20
+      ],
+      "cost": 0.1,
+      "instruction": "葉を1〜2枚、真上から枠いっぱいに映してください",
+      "question": "葉の形はどれに近いですか？",
+      "outcomes": [
+        {
+          "id": "pinnately_lobed",
+          "label": "縁が羽のように深く切れ込む"
+        },
+        {
+          "id": "palmate_or_trifoliate",
+          "label": "手のひら状に裂ける／小葉が3〜5枚"
+        },
+        {
+          "id": "pinnately_compound",
+          "label": "小さな葉が軸の左右に並ぶ（羽状複葉）"
+        },
+        {
+          "id": "simple_entire",
+          "label": "切れ込みのない1枚の葉（卵形・ハート形・丸いなど）"
+        },
+        {
+          "id": "linear",
+          "label": "細長い線形〜披針形"
+        }
+      ]
+    },
+    {
+      "id": "leaf_underside_hairs",
+      "label": "葉の裏の毛",
+      "part": "leaf",
+      "capture_mode": "underside",
+      "target_pitch_deg": [
+        15,
+        85
+      ],
+      "cost": 0.3,
+      "instruction": "葉の下にカメラを入れて見上げ、葉の裏に近づいてください",
+      "question": "葉の裏はどうなっていますか？",
+      "outcomes": [
+        {
+          "id": "white_woolly",
+          "label": "白い綿毛が密生して白っぽい"
+        },
+        {
+          "id": "sparse_hairs",
+          "label": "毛がまばらにある"
+        },
+        {
+          "id": "glabrous",
+          "label": "毛がない（つるっとしている）"
+        }
+      ]
+    },
+    {
+      "id": "stem_cross_section",
+      "label": "茎の断面",
+      "part": "stem",
+      "capture_mode": "macro",
+      "target_pitch_deg": null,
+      "cost": 0.3,
+      "instruction": "茎に数 cm まで近づき、茎の形（角ばっているか）がわかるように映してください",
+      "question": "茎の断面（形）はどれに近いですか？（指でつまんで転がすとわかります）",
+      "outcomes": [
+        {
+          "id": "round",
+          "label": "丸い"
+        },
+        {
+          "id": "square",
+          "label": "四角い"
+        },
+        {
+          "id": "angled",
+          "label": "角（稜）がある・三角っぽい"
+        },
+        {
+          "id": "no_stem",
+          "label": "茎がない（葉と花茎が根元から直接出る）"
+        }
+      ]
+    },
+    {
+      "id": "stem_hair_pattern",
+      "label": "茎の毛",
+      "part": "stem",
+      "capture_mode": "macro",
+      "target_pitch_deg": null,
+      "cost": 0.3,
+      "instruction": "茎に数 cm まで近づき、毛の生え方がわかるように映してください",
+      "question": "茎の毛はどうなっていますか？",
+      "outcomes": [
+        {
+          "id": "dense",
+          "label": "全体に毛が多い"
+        },
+        {
+          "id": "sparse",
+          "label": "毛がまばら"
+        },
+        {
+          "id": "single_line",
+          "label": "片側に1列だけ毛がある"
+        },
+        {
+          "id": "glabrous",
+          "label": "毛がない"
+        }
+      ]
+    },
+    {
+      "id": "leaf_clasping_stem",
+      "label": "葉の付け根（茎を抱くか）",
+      "part": "leaf",
+      "capture_mode": "macro",
+      "target_pitch_deg": [
+        -40,
+        40
+      ],
+      "cost": 0.25,
+      "instruction": "茎に付いている葉の付け根に、横から近づいてください",
+      "question": "茎に付く葉の付け根はどうなっていますか？",
+      "outcomes": [
+        {
+          "id": "clasping",
+          "label": "葉の基部が茎を包む・抱く"
+        },
+        {
+          "id": "not_clasping",
+          "label": "抱かない（柄がある・茎に付くだけ）"
+        },
+        {
+          "id": "no_stem_leaves",
+          "label": "茎に葉がない（根元にしか葉がない）"
+        }
+      ]
+    },
+    {
+      "id": "plant_odor",
+      "label": "匂い",
+      "part": "odor",
+      "capture_mode": "manual",
+      "target_pitch_deg": null,
+      "cost": 0.15,
+      "instruction": "葉を1枚だけ指で軽くこすって匂いを確かめてください（かぶれやすい方・手袋がない場合は「確認しない」を選んでください）",
+      "question": "葉をこすったときの匂いは？",
+      "outcomes": [
+        {
+          "id": "strong_distinct",
+          "label": "独特の強い匂い・香りがある"
+        },
+        {
+          "id": "onion_like",
+          "label": "ネギ・ニラのような匂い"
+        },
+        {
+          "id": "none",
+          "label": "特に匂いはない"
+        }
+      ]
+    }
+  ],
+  "species_order": [
+    "taraxacum_officinale",
+    "taraxacum_platycarpum",
+    "erigeron_philadelphicus",
+    "erigeron_annuus",
+    "veronica_persica",
+    "veronica_arvensis",
+    "oxalis_corniculata",
+    "oxalis_debilis",
+    "vicia_sativa",
+    "vicia_hirsuta",
+    "lamium_amplexicaule",
+    "lamium_purpureum",
+    "stellaria_media",
+    "cerastium_glomeratum",
+    "capsella_bursa_pastoris",
+    "lepidium_virginicum",
+    "houttuynia_cordata",
+    "artemisia_indica",
+    "plantago_asiatica",
+    "commelina_communis",
+    "trifolium_repens",
+    "trifolium_pratense",
+    "causonis_japonica",
+    "persicaria_longiseta",
+    "cardamine_occulta",
+    "oenanthe_javanica",
+    "allium_macrostemon",
+    "geranium_thunbergii",
+    "youngia_japonica",
+    "sonchus_oleraceus"
+  ],
+  "likelihoods": {
+    "taraxacum_officinale": {
+      "flower_color": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.9466,
+        0.0267,
+        0.0267
+      ],
+      "growth_habit": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.5786,
+        0.3947
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.296,
+        0.02,
+        0.664
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "taraxacum_platycarpum": {
+      "flower_color": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "growth_habit": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.5786,
+        0.3947
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.388,
+        0.02,
+        0.572
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "erigeron_philadelphicus": {
+      "flower_color": [
+        0.016,
+        0.568,
+        0.016,
+        0.384,
+        0.016
+      ],
+      "flower_structure": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.384,
+        0.016,
+        0.016,
+        0.568,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.9466,
+        0.0267,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "erigeron_annuus": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.292,
+        0.016,
+        0.016,
+        0.66,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "veronica_persica": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.66,
+        0.292,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.02,
+        0.94,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.48,
+        0.48,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "veronica_arvensis": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.752,
+        0.016,
+        0.2
+      ],
+      "flower_structure": [
+        0.016,
+        0.66,
+        0.292,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "oxalis_corniculata": {
+      "flower_color": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.02,
+        0.94,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "oxalis_debilis": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.4866,
+        0.4867
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.48,
+        0.02,
+        0.48
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "vicia_sativa": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.02,
+        0.94,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "vicia_hirsuta": {
+      "flower_color": [
+        0.016,
+        0.568,
+        0.384,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.568,
+        0.384,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.02,
+        0.94,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "lamium_amplexicaule": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.9466,
+        0.0267,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "lamium_purpureum": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.3027,
+        0.0267,
+        0.6706
+      ]
+    },
+    "stellaria_media": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.02,
+        0.94,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.94,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "cerastium_glomeratum": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "capsella_bursa_pastoris": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.476,
+        0.016,
+        0.476,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.48,
+        0.48,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.9466,
+        0.0267,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "lepidium_virginicum": {
+      "flower_color": [
+        0.016,
+        0.568,
+        0.016,
+        0.016,
+        0.384
+      ],
+      "flower_structure": [
+        0.016,
+        0.384,
+        0.016,
+        0.568,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.476,
+        0.016,
+        0.016,
+        0.476,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.3027,
+        0.0267,
+        0.6706
+      ]
+    },
+    "houttuynia_cordata": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.384,
+        0.568
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.572,
+        0.02,
+        0.388,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.9466,
+        0.0267,
+        0.0267
+      ]
+    },
+    "artemisia_indica": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.016,
+        0.016,
+        0.936
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.476,
+        0.476
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.9466,
+        0.0267,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.48,
+        0.02,
+        0.48,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.9466,
+        0.0267,
+        0.0267
+      ]
+    },
+    "plantago_asiatica": {
+      "flower_color": [
+        0.016,
+        0.384,
+        0.016,
+        0.016,
+        0.568
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "commelina_communis": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.48,
+        0.48,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.476,
+        0.476
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.9466,
+        0.0267,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "trifolium_repens": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.02,
+        0.94,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.3947,
+        0.5786
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "trifolium_pratense": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.48,
+        0.48,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "causonis_japonica": {
+      "flower_color": [
+        0.384,
+        0.016,
+        0.016,
+        0.016,
+        0.568
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_shape": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.48,
+        0.02,
+        0.48,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.3027,
+        0.0267,
+        0.6706
+      ]
+    },
+    "persicaria_longiseta": {
+      "flower_color": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.568,
+        0.384
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.4866,
+        0.4867
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "cardamine_occulta": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.568,
+        0.016,
+        0.384,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.388,
+        0.572,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.292,
+        0.016,
+        0.66,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "oenanthe_javanica": {
+      "flower_color": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.48,
+        0.48,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.936,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.48,
+        0.02,
+        0.48,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.9466,
+        0.0267,
+        0.0267
+      ]
+    },
+    "allium_macrostemon": {
+      "flower_color": [
+        0.016,
+        0.568,
+        0.016,
+        0.384,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.016,
+        0.016,
+        0.936,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.48,
+        0.48,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.016,
+        0.016,
+        0.016,
+        0.936
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.5786,
+        0.0267,
+        0.3947
+      ],
+      "plant_odor": [
+        0.0267,
+        0.9466,
+        0.0267
+      ]
+    },
+    "geranium_thunbergii": {
+      "flower_color": [
+        0.016,
+        0.384,
+        0.016,
+        0.568,
+        0.016
+      ],
+      "flower_structure": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "growth_habit": [
+        0.02,
+        0.48,
+        0.48,
+        0.02
+      ],
+      "leaf_shape": [
+        0.016,
+        0.936,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "youngia_japonica": {
+      "flower_color": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "growth_habit": [
+        0.388,
+        0.572,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_clasping_stem": [
+        0.0267,
+        0.5786,
+        0.3947
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    },
+    "sonchus_oleraceus": {
+      "flower_color": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "flower_structure": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "involucre_reflexed": [
+        0.0267,
+        0.9466,
+        0.0267
+      ],
+      "growth_habit": [
+        0.02,
+        0.94,
+        0.02,
+        0.02
+      ],
+      "leaf_shape": [
+        0.936,
+        0.016,
+        0.016,
+        0.016,
+        0.016
+      ],
+      "leaf_underside_hairs": [
+        0.0267,
+        0.0267,
+        0.9466
+      ],
+      "stem_cross_section": [
+        0.94,
+        0.02,
+        0.02,
+        0.02
+      ],
+      "stem_hair_pattern": [
+        0.02,
+        0.02,
+        0.02,
+        0.94
+      ],
+      "leaf_clasping_stem": [
+        0.9466,
+        0.0267,
+        0.0267
+      ],
+      "plant_odor": [
+        0.0267,
+        0.0267,
+        0.9466
+      ]
+    }
+  }
+}

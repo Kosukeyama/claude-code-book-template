@@ -4,34 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <!--
-    セキュリティ: 外部リソースを一切読み込まず、通信 (fetch/XHR/WebSocket) も connect-src 'none' で禁止。
-    撮影画像は端末のメモリ上 (Blob) にのみ保持され、どこにも送信されない。
-    将来 VLM API へ送る場合は、ここの connect-src に送信先オリジンを明示的に追加すること。
+    Content Security Policy（ワイルドカードなし）
+      connect-src : 自サイト（参照データ JSON）と、自前の Cloudflare Workers VLM プロキシのみ。
+                    ★ Worker をデプロイしたら下の https://plant-vlm-proxy.example.workers.dev を
+                      自分の Worker のオリジンに置き換え、config.js の vlmEndpoint も設定すること。
+      img-src     : 自サイト・撮影画像(blob:)・参照写真のオープン画像ホスト 3 つのみ。
+      script-src  : 自サイトのモジュールのみ（インラインスクリプト・eval 不可）。
   -->
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; media-src 'self' blob: mediastream:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://inaturalist-open-data.s3.amazonaws.com https://static.inaturalist.org https://upload.wikimedia.org; media-src 'self' blob: mediastream:; connect-src 'self' https://plant-vlm-proxy.example.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#000000">
   <title>Plant Scanner PoC</title>
   <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <script type="module" src="app.js"></script>
 </head>
 <body>
   <!-- ===== 開始画面 ===== -->
   <section id="start-screen" class="screen start">
     <div class="start-card">
       <h1>🌿 Plant Scanner PoC</h1>
-      <p>カメラをかざすだけで、3 つの角度から植物を自動撮影します。</p>
-      <ol class="step-list">
-        <li>植物の<strong>全体</strong>を上から</li>
-        <li>下から見上げて<strong>葉の裏</strong>を</li>
-        <li>近づいて<strong>花・茎</strong>をマクロで</li>
-      </ol>
-      <p class="privacy">
-        🔒 撮影した画像はこの端末のメモリ上にのみ保持され、外部へは送信されません（このページは通信自体を無効化しています）。
-        ページを閉じると破棄されます。
-      </p>
-      <button id="start-btn" class="primary" type="button">スキャンを開始（カメラ・センサーを許可）</button>
+      <p>カメラをかざすと、見分けるのに一番役立つ部位をアプリが選んで撮影を案内します（最大 4 回）。</p>
+      <ul class="feature-list">
+        <li>日本の身近な野草 30 種から推定します</li>
+        <li>撮影できない部位は「見えない」でスキップできます</li>
+        <li>結果画面で、自分の写真と参照写真・分類基準を見比べられます</li>
+      </ul>
+
+      <p class="disclaimer">※本アプリの判定結果は学習・観察用の参考情報です。有毒植物との誤認による事故を防ぐため、野生植物の食用・薬用の判断には絶対に使用しないでください。</p>
+
+      <label class="toggle-row">
+        <input id="geo-toggle" type="checkbox">
+        <span>位置情報で季節を補正する（緯度のみを端末内で使用し、送信・保存しません）</span>
+      </label>
+
+      <p id="mode-status" class="privacy"></p>
+      <p id="data-status" class="privacy">参照データを読み込んでいます…</p>
+
+      <button id="start-btn" class="primary" type="button" disabled>スキャンを開始（カメラ・センサーを許可）</button>
       <p id="start-error" class="error" hidden></p>
     </div>
   </section>
@@ -48,7 +58,7 @@
       </svg>
       <div id="analyzing" class="analyzing" hidden>
         <div class="spinner"></div>
-        <span>解析中…</span>
+        <span id="analyzing-text">処理中…</span>
       </div>
     </div>
 
@@ -62,6 +72,9 @@
       <button id="debug-btn" class="icon-btn" type="button" aria-label="デバッグ表示">🐞</button>
       <button id="lens-btn" class="icon-btn" type="button" aria-label="カメラ切替" hidden>⟲</button>
     </header>
+
+    <!-- 判定結果のトースト -->
+    <div id="toast" class="toast" role="status" hidden></div>
 
     <!-- 角度インジケータ -->
     <aside class="angle-gauge" aria-label="カメラの仰角">
@@ -106,13 +119,34 @@
           <span>ピント閾値 <b id="th-value"></b></span>
           <input id="th-slider" type="range" min="0.10" max="0.95" step="0.01">
         </label>
-        <button id="th-reset" class="small-btn" type="button">閾値をステップ既定値に戻す</button>
+        <button id="th-reset" class="small-btn" type="button">閾値を既定値に戻す</button>
+      </div>
+
+      <div class="action-row">
+        <button id="skip-part-btn" class="small-btn" type="button" hidden>この部位は見えない</button>
+        <button id="answer-btn" class="small-btn" type="button" disabled>撮影せずに答える</button>
       </div>
 
       <div class="shutter-row">
+        <button id="finish-btn" class="small-btn ghost" type="button" disabled>ここで終了</button>
         <button id="shutter-btn" class="shutter" type="button" aria-label="手動で撮影" disabled></button>
+        <span class="shutter-spacer"></span>
       </div>
     </footer>
+
+    <!-- 質問シート（手動回答フォールバック） -->
+    <div id="question-sheet" class="sheet" role="dialog" aria-modal="true" aria-labelledby="q-title" hidden>
+      <div class="sheet-card">
+        <h2 id="q-title" class="sheet-title"></h2>
+        <p id="q-message" class="sheet-message" hidden></p>
+        <img id="q-image" class="sheet-image" alt="" hidden>
+        <div id="q-options" class="options"></div>
+        <div class="sheet-actions">
+          <button id="q-unknown" class="small-btn" type="button">わからない</button>
+          <button id="q-skip-part" class="small-btn" type="button">この部位は見えない</button>
+        </div>
+      </div>
+    </div>
 
     <!-- カメラ停止時の再開ボタン -->
     <div id="resume-box" class="resume-box" hidden>
@@ -123,12 +157,25 @@
 
   <!-- ===== 結果画面 ===== -->
   <section id="result-screen" class="screen result" hidden>
-    <h2>撮影完了</h2>
-    <h3>推定結果（モック）</h3>
+    <!-- 食用・薬用判断の禁止警告（常時表示） -->
+    <div class="disclaimer sticky-disclaimer" role="note">
+      ※本アプリの判定結果は学習・観察用の参考情報です。有毒植物との誤認による事故を防ぐため、野生植物の食用・薬用の判断には絶対に使用しないでください。
+    </div>
+
+    <h2>同定結果</h2>
+    <div id="result-summary" class="result-summary"></div>
+    <div id="toxic-banner" class="toxic-banner" role="alert" hidden></div>
+
+    <h3>候補（参照データとの比較）</h3>
     <ul id="candidate-list" class="candidate-list"></ul>
-    <h3>キーフレーム</h3>
+
+    <h3>今回の観測</h3>
+    <ul id="observation-list" class="observation-list"></ul>
+
+    <h3>撮影したキーフレーム</h3>
     <ul id="keyframe-list" class="keyframe-list"></ul>
-    <p class="privacy">画像は端末内にのみ保持されています。「保存」で端末にダウンロードできます。</p>
+
+    <p class="privacy">撮影画像は端末のメモリ上にのみ保持されています（AI 判定を有効にした場合のみ、判定のために縮小画像を送信します。サーバーには保存されません）。参照写真の著作権は各撮影者に帰属し、表示のライセンスに従って利用しています。</p>
     <div class="result-actions">
       <button id="restart-btn" class="primary" type="button">再撮影する</button>
     </div>

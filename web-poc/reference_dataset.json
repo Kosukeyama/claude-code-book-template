@@ -1,0 +1,2555 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-09T23:30:02.458Z",
+  "generator": "scripts/build_reference_dataset.mjs",
+  "description": "日本の身近な野草 30 種の参照データ。分類基準は図鑑記載の要約（学習・観察用）。写真はオープンライセンスの外部 URL のみで、画像本体は含まない。",
+  "license_policy": {
+    "allowed_photo_licenses": [
+      "cc0",
+      "cc-by",
+      "cc-by-sa"
+    ],
+    "excluded": [
+      "all-rights-reserved",
+      "cc-by-nc*",
+      "cc-by-nd*",
+      "public domain 表記（ライセンス不明確のため）"
+    ],
+    "note": "各写真の attribution と license を写真と一緒に必ず表示すること。"
+  },
+  "allowed_image_hosts": [
+    "inaturalist-open-data.s3.amazonaws.com",
+    "static.inaturalist.org",
+    "upload.wikimedia.org"
+  ],
+  "sources": [
+    {
+      "name": "iNaturalist",
+      "url": "https://www.inaturalist.org/",
+      "usage": "Research Grade 観察のオープンライセンス写真"
+    },
+    {
+      "name": "GBIF Backbone Taxonomy",
+      "url": "https://www.gbif.org/",
+      "usage": "科・属（分類階層）"
+    },
+    {
+      "name": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/",
+      "usage": "写真の補完"
+    }
+  ],
+  "disclaimer": "本データの判定・記述は学習・観察用の参考情報です。野生植物の食用・薬用の判断には絶対に使用しないでください。",
+  "species": [
+    {
+      "id": "taraxacum_officinale",
+      "japanese_name": "セイヨウタンポポ",
+      "scientific_name": "Taraxacum officinale",
+      "taxonomy": {
+        "family": "Asteraceae",
+        "family_ja": "キク科",
+        "genus": "Taraxacum",
+        "gbif_usage_key": 5394163,
+        "inat_taxon_id": 47602
+      },
+      "origin": "帰化（ヨーロッパ原産）",
+      "diagnostic_traits": {
+        "flower": "黄色の頭花（舌状花のみ）で径3〜5cm。花茎1本に頭花1個。",
+        "leaf": "根生葉のみのロゼット。羽状に深く切れ込み、裂片は下向きに尖る。",
+        "stem": "花茎は中空で葉がなく、切ると白い乳液が出る。",
+        "fruit": "綿毛のある痩果が球状に集まる。"
+      },
+      "key_feature": "総苞外片が開花時に下向きに反り返る",
+      "similar_species_diff": [
+        {
+          "species_id": "taraxacum_platycarpum",
+          "name": "カントウタンポポ",
+          "diff": "カントウタンポポは総苞外片が反り返らず内片に圧着する。雑種には中間的なものもある。"
+        },
+        {
+          "species_id": "sonchus_oleraceus",
+          "name": "ノゲシ",
+          "diff": "ノゲシは茎が立って分枝し茎に葉が付く。1本の茎に複数の頭花をつける。"
+        }
+      ],
+      "habitat": "道端・空き地・芝地など日当たりのよい撹乱地",
+      "flowering_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371804763/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/371804763/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/210182971",
+          "observation_taxon": "Taraxacum officinale",
+          "quality_grade": "research",
+          "observed_on": "2024-04-26"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361574420/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/361574420/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/204556678",
+          "observation_taxon": "Taraxacum officinale",
+          "quality_grade": "research",
+          "observed_on": "2024-03-30"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365587703/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365587703/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/206726290",
+          "observation_taxon": "Taraxacum officinale",
+          "quality_grade": "research",
+          "observed_on": "2024-04-11"
+        }
+      ]
+    },
+    {
+      "id": "taraxacum_platycarpum",
+      "japanese_name": "カントウタンポポ",
+      "scientific_name": "Taraxacum platycarpum",
+      "taxonomy": {
+        "family": "Asteraceae",
+        "family_ja": "キク科",
+        "genus": "Taraxacum",
+        "gbif_usage_key": 5393953,
+        "inat_taxon_id": 447299
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "黄色の頭花で径3.5〜4cm。花茎1本に頭花1個。",
+        "leaf": "根生葉のロゼット。羽状に切れ込む。",
+        "stem": "花茎は中空で葉がなく、白い乳液が出る。",
+        "fruit": "綿毛のある痩果。"
+      },
+      "key_feature": "総苞外片は反り返らず内片に圧着し、先端に小さな角状突起がある",
+      "similar_species_diff": [
+        {
+          "species_id": "taraxacum_officinale",
+          "name": "セイヨウタンポポ",
+          "diff": "セイヨウタンポポは総苞外片が下向きに反り返る。花期が長く市街地に多い。"
+        }
+      ],
+      "habitat": "関東〜中部地方の田畑の畦、土手、古くからの草地",
+      "flowering_months": [
+        3,
+        4,
+        5
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635148222/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/635148222/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/348272986",
+          "observation_taxon": "Taraxacum platycarpum platycarpum",
+          "quality_grade": "research",
+          "observed_on": "2026-04-06"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365063631/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/365063631/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/206420136",
+          "observation_taxon": "Taraxacum platycarpum",
+          "quality_grade": "research",
+          "observed_on": "2024-04-10"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118849834/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/118849834/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) IMORI MIHO, some rights reserved (CC BY)",
+          "creator": "IMORI MIHO",
+          "source_url": "https://www.inaturalist.org/observations/72848307",
+          "observation_taxon": "Taraxacum platycarpum",
+          "quality_grade": "research",
+          "observed_on": "2021-04-04"
+        }
+      ]
+    },
+    {
+      "id": "erigeron_philadelphicus",
+      "japanese_name": "ハルジオン",
+      "scientific_name": "Erigeron philadelphicus",
+      "taxonomy": {
+        "family": "Asteraceae",
+        "family_ja": "キク科",
+        "genus": "Erigeron",
+        "gbif_usage_key": 3119285,
+        "inat_taxon_id": 67820
+      },
+      "origin": "帰化（北アメリカ原産）",
+      "diagnostic_traits": {
+        "flower": "白〜淡紅色の頭花で径2〜2.5cm。糸状の舌状花が非常に多い。蕾は下を向いてうなだれる。",
+        "leaf": "根生葉はへら形。茎葉の基部は耳状に張り出して茎を抱く。",
+        "stem": "茎は中空で、軟らかい毛が多い。",
+        "fruit": "冠毛のある小さな痩果。"
+      },
+      "key_feature": "茎葉の基部が茎を抱き、茎が中空、蕾がうなだれる",
+      "similar_species_diff": [
+        {
+          "species_id": "erigeron_annuus",
+          "name": "ヒメジョオン",
+          "diff": "ヒメジョオンは茎が中実（白い髄が詰まる）で、葉は茎を抱かない。蕾はうなだれず、花期は初夏〜秋。"
+        }
+      ],
+      "habitat": "道端・空き地・畑の周り",
+      "flowering_months": [
+        4,
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627430945/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/627430945/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) IMORI MIHO, some rights reserved (CC BY)",
+          "creator": "IMORI MIHO",
+          "source_url": "https://www.inaturalist.org/observations/344358269",
+          "observation_taxon": "Erigeron philadelphicus",
+          "quality_grade": "research",
+          "observed_on": "2026-03-22"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628041655/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/628041655/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/344671866",
+          "observation_taxon": "Erigeron philadelphicus",
+          "quality_grade": "research",
+          "observed_on": "2026-03-22"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192340527/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192340527/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/113871580",
+          "observation_taxon": "Erigeron philadelphicus",
+          "quality_grade": "research",
+          "observed_on": "2022-04-30"
+        }
+      ]
+    },
+    {
+      "id": "erigeron_annuus",
+      "japanese_name": "ヒメジョオン",
+      "scientific_name": "Erigeron annuus",
+      "taxonomy": {
+        "family": "Asteraceae",
+        "family_ja": "キク科",
+        "genus": "Erigeron",
+        "gbif_usage_key": 3117449,
+        "inat_taxon_id": 76897
+      },
+      "origin": "帰化（北アメリカ原産）",
+      "diagnostic_traits": {
+        "flower": "白い頭花で径約2cm。舌状花はハルジオンより少なく幅が広い。",
+        "leaf": "茎葉は披針形で、基部は茎を抱かない。",
+        "stem": "茎は中実で白い髄が詰まる。毛はまばら。",
+        "fruit": "冠毛のある小さな痩果。"
+      },
+      "key_feature": "茎が中実で、葉は茎を抱かない",
+      "similar_species_diff": [
+        {
+          "species_id": "erigeron_philadelphicus",
+          "name": "ハルジオン",
+          "diff": "ハルジオンは茎が中空で葉が茎を抱き、蕾がうなだれる。花期は春。"
+        }
+      ],
+      "habitat": "道端・空き地・河原",
+      "flowering_months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453254425/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/453254425/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/253163825",
+          "observation_taxon": "Erigeron annuus",
+          "quality_grade": "research",
+          "observed_on": "2024-11-26"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666770218/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/666770218/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Timur Kalininsky, some rights reserved (CC BY)",
+          "creator": "Timur Kalininsky",
+          "source_url": "https://www.inaturalist.org/observations/365226071",
+          "observation_taxon": "Erigeron annuus",
+          "quality_grade": "research",
+          "observed_on": "2021-12-16"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667665086/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/667665086/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/365679144",
+          "observation_taxon": "Erigeron annuus",
+          "quality_grade": "research",
+          "observed_on": "2026-05-27"
+        }
+      ]
+    },
+    {
+      "id": "veronica_persica",
+      "japanese_name": "オオイヌノフグリ",
+      "scientific_name": "Veronica persica",
+      "taxonomy": {
+        "family": "Plantaginaceae",
+        "family_ja": "オオバコ科",
+        "genus": "Veronica",
+        "gbif_usage_key": 3172077,
+        "inat_taxon_id": 55666
+      },
+      "origin": "帰化（ユーラシア原産）",
+      "diagnostic_traits": {
+        "flower": "径8〜10mmの瑠璃色の花。花冠は4裂し、濃い色の筋が入る。花柄が長い。",
+        "leaf": "卵円形で縁に鈍い鋸歯があり、下部は対生。",
+        "stem": "地を這って広がり、毛がある。",
+        "fruit": "2つに分かれたハート形の蒴果。"
+      },
+      "key_feature": "長い花柄の先に咲く、径1cm近い瑠璃色の花",
+      "similar_species_diff": [
+        {
+          "species_id": "veronica_arvensis",
+          "name": "タチイヌノフグリ",
+          "diff": "タチイヌノフグリは茎が直立し、花は径約4mmと小さく花柄がほとんどない。"
+        }
+      ],
+      "habitat": "畑・道端・土手などの日当たりのよい場所",
+      "flowering_months": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175749088/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175749088/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Timur Kalininsky, some rights reserved (CC BY)",
+          "creator": "Timur Kalininsky",
+          "source_url": "https://www.inaturalist.org/observations/104833349",
+          "observation_taxon": "Veronica persica",
+          "quality_grade": "research",
+          "observed_on": "2022-01-09"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69178900/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69178900/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Yoshihiro Tokue, some rights reserved (CC BY)",
+          "creator": "Yoshihiro Tokue",
+          "source_url": "https://www.inaturalist.org/observations/43609639",
+          "observation_taxon": "Veronica persica",
+          "quality_grade": "research",
+          "observed_on": "2020-03-26"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501728609/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501728609/small.jpeg",
+          "license": "CC0",
+          "license_code": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attribution": "no rights reserved",
+          "creator": "Mason Brock",
+          "source_url": "https://www.inaturalist.org/observations/279401253",
+          "observation_taxon": "Veronica persica",
+          "quality_grade": "research",
+          "observed_on": "2025-03-24"
+        }
+      ]
+    },
+    {
+      "id": "veronica_arvensis",
+      "japanese_name": "タチイヌノフグリ",
+      "scientific_name": "Veronica arvensis",
+      "taxonomy": {
+        "family": "Plantaginaceae",
+        "family_ja": "オオバコ科",
+        "genus": "Veronica",
+        "gbif_usage_key": 3172048,
+        "inat_taxon_id": 55748
+      },
+      "origin": "帰化（ヨーロッパ原産）",
+      "diagnostic_traits": {
+        "flower": "径約4mmの青紫色の花。花柄がごく短く、葉や苞の間に埋もれるように咲く。",
+        "leaf": "卵形で鈍い鋸歯がある。上部の苞葉は細い。",
+        "stem": "直立し、毛が多い。",
+        "fruit": "扁平なハート形の蒴果。"
+      },
+      "key_feature": "茎が直立し、小さな花が葉腋に埋もれる",
+      "similar_species_diff": [
+        {
+          "species_id": "veronica_persica",
+          "name": "オオイヌノフグリ",
+          "diff": "オオイヌノフグリは地を這い、花は径約1cmで長い花柄がある。"
+        }
+      ],
+      "habitat": "道端・芝地・畑",
+      "flowering_months": [
+        4,
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501217869/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/501217869/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/279125952",
+          "observation_taxon": "Veronica arvensis",
+          "quality_grade": "research",
+          "observed_on": "2025-05-07"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66229820/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66229820/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Yoshimasa Uchiyama, some rights reserved (CC BY)",
+          "creator": "Yoshimasa Uchiyama",
+          "source_url": "https://www.inaturalist.org/observations/41744244",
+          "observation_taxon": "Veronica arvensis",
+          "quality_grade": "research",
+          "observed_on": "2020-04-07"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188420014/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188420014/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/111602828",
+          "observation_taxon": "Veronica arvensis",
+          "quality_grade": "research",
+          "observed_on": "2022-04-16"
+        }
+      ]
+    },
+    {
+      "id": "oxalis_corniculata",
+      "japanese_name": "カタバミ",
+      "scientific_name": "Oxalis corniculata",
+      "taxonomy": {
+        "family": "Oxalidaceae",
+        "family_ja": "カタバミ科",
+        "genus": "Oxalis",
+        "gbif_usage_key": 8427624,
+        "inat_taxon_id": 53168
+      },
+      "origin": "在来（史前帰化とも）",
+      "diagnostic_traits": {
+        "flower": "径約8mmの黄色い5弁花。",
+        "leaf": "ハート形の小葉3枚からなる複葉。夜や曇天時には閉じる。",
+        "stem": "地を這い、節から根を出す。毛がある。",
+        "fruit": "円柱形の蒴果。熟すと種子を弾き飛ばす。"
+      },
+      "key_feature": "黄色い5弁花とハート形の3小葉",
+      "similar_species_diff": [
+        {
+          "species_id": "oxalis_debilis",
+          "name": "ムラサキカタバミ",
+          "diff": "ムラサキカタバミは花が桃紫色で、地上茎がなく葉と花茎が地下の鱗茎から出る。"
+        },
+        {
+          "species_id": "trifolium_repens",
+          "name": "シロツメクサ",
+          "diff": "シロツメクサの小葉は丸〜楕円形で白い斑紋が入り、花は白い球状。"
+        }
+      ],
+      "habitat": "道端・庭・畑・石垣のすき間",
+      "flowering_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340071574/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/340071574/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/193579501",
+          "observation_taxon": "Oxalis corniculata",
+          "quality_grade": "research",
+          "observed_on": "2023-12-10"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335839441/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/335839441/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) IMORI MIHO, some rights reserved (CC BY)",
+          "creator": "IMORI MIHO",
+          "source_url": "https://www.inaturalist.org/observations/191438482",
+          "observation_taxon": "Oxalis corniculata",
+          "quality_grade": "research",
+          "observed_on": "2023-11-19"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743170855/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/743170855/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) unipon, some rights reserved (CC BY)",
+          "creator": "unipon",
+          "source_url": "https://www.inaturalist.org/observations/404662703",
+          "observation_taxon": "Oxalis corniculata",
+          "quality_grade": "research",
+          "observed_on": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "id": "oxalis_debilis",
+      "japanese_name": "ムラサキカタバミ",
+      "scientific_name": "Oxalis debilis",
+      "taxonomy": {
+        "family": "Oxalidaceae",
+        "family_ja": "カタバミ科",
+        "genus": "Oxalis",
+        "gbif_usage_key": 2891707,
+        "inat_taxon_id": 61963
+      },
+      "origin": "帰化（南アメリカ原産）",
+      "diagnostic_traits": {
+        "flower": "桃紫色の5弁花で径約1.5cm。中心は淡い緑白色。",
+        "leaf": "ハート形の小葉3枚。カタバミより大きく、裏面に橙色の小点がある。",
+        "stem": "地上茎はなく、葉と花茎は地下の鱗茎から直接出る。",
+        "fruit": "日本ではほとんど結実せず、鱗茎（むかご）で増える。"
+      },
+      "key_feature": "桃紫色の花と、鱗茎から直接出る大きな3小葉",
+      "similar_species_diff": [
+        {
+          "species_id": "oxalis_corniculata",
+          "name": "カタバミ",
+          "diff": "カタバミは花が黄色く小さく、茎が地を這う。"
+        },
+        {
+          "species_id": null,
+          "name": "イモカタバミ",
+          "diff": "イモカタバミは花の中心が濃い紅紫色で、葯が黄色い。"
+        }
+      ],
+      "habitat": "庭・道端・畑",
+      "flowering_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387738717/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/387738717/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/219080601",
+          "observation_taxon": "Oxalis debilis",
+          "quality_grade": "research",
+          "observed_on": "2024-05-29"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193390570/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/193390570/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/114525539",
+          "observation_taxon": "Oxalis debilis",
+          "quality_grade": "research",
+          "observed_on": "2022-05-02"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757792842/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757792842/small.jpg",
+          "license": "CC0",
+          "license_code": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attribution": "no rights reserved",
+          "creator": "Wren L.",
+          "source_url": "https://www.inaturalist.org/observations/411886144",
+          "observation_taxon": "Oxalis debilis",
+          "quality_grade": "research",
+          "observed_on": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "id": "vicia_sativa",
+      "japanese_name": "カラスノエンドウ（ヤハズエンドウ）",
+      "scientific_name": "Vicia sativa subsp. nigra",
+      "taxonomy": {
+        "family": "Fabaceae",
+        "family_ja": "マメ科",
+        "genus": "Vicia",
+        "gbif_usage_key": 2975035,
+        "inat_taxon_id": 710103
+      },
+      "origin": "在来（史前帰化とも）",
+      "diagnostic_traits": {
+        "flower": "紅紫色の蝶形花で長さ12〜18mm。葉腋に1〜2個つく。",
+        "leaf": "羽状複葉で、小葉の先が凹む（矢筈形）。先端は巻きひげになる。",
+        "stem": "稜があって角張り、ほかの草に絡む。",
+        "fruit": "豆果は熟すと黒くなる。"
+      },
+      "key_feature": "先が凹んだ小葉と、葉腋の大きめの紅紫色の蝶形花",
+      "similar_species_diff": [
+        {
+          "species_id": "vicia_hirsuta",
+          "name": "スズメノエンドウ",
+          "diff": "スズメノエンドウは花が長さ3〜4mmと小さく白〜淡紫色で、数個集まって咲く。豆果に毛がある。"
+        },
+        {
+          "species_id": null,
+          "name": "カスマグサ",
+          "diff": "カスマグサは花の大きさが両者の中間で、花柄に1〜3個つく。"
+        }
+      ],
+      "habitat": "道端・土手・畑の周り",
+      "flowering_months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643476796/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643476796/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/352572810",
+          "observation_taxon": "Vicia sativa nigra",
+          "quality_grade": "research",
+          "observed_on": "2026-04-24"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66475568/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66475568/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Se Lena, some rights reserved (CC BY)",
+          "creator": "Se Lena",
+          "source_url": "https://www.inaturalist.org/observations/41891196",
+          "observation_taxon": "Vicia sativa nigra",
+          "quality_grade": "research",
+          "observed_on": "2020-04-11"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638435157/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/638435157/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) りなべる, some rights reserved (CC BY)",
+          "creator": "りなべる",
+          "source_url": "https://www.inaturalist.org/observations/349944275",
+          "observation_taxon": "Vicia sativa nigra",
+          "quality_grade": "research",
+          "observed_on": "2026-04-14"
+        }
+      ]
+    },
+    {
+      "id": "vicia_hirsuta",
+      "japanese_name": "スズメノエンドウ",
+      "scientific_name": "Vicia hirsuta",
+      "taxonomy": {
+        "family": "Fabaceae",
+        "family_ja": "マメ科",
+        "genus": "Vicia",
+        "gbif_usage_key": 2975328,
+        "inat_taxon_id": 56188
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "長さ3〜4mmの白〜淡紫色の小さな蝶形花が、長い花柄の先に数個集まる。",
+        "leaf": "細い小葉が多数並ぶ羽状複葉で、先端は巻きひげ。",
+        "stem": "細く、稜がある。",
+        "fruit": "豆果は短く毛があり、種子は2個。"
+      },
+      "key_feature": "ごく小さな白〜淡紫色の花が数個集まり、豆果に毛がある",
+      "similar_species_diff": [
+        {
+          "species_id": "vicia_sativa",
+          "name": "カラスノエンドウ",
+          "diff": "カラスノエンドウは花が大きく紅紫色で、小葉の先が凹む。"
+        }
+      ],
+      "habitat": "道端・土手・草地",
+      "flowering_months": [
+        4,
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650724344/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650724344/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) りなべる, some rights reserved (CC BY)",
+          "creator": "りなべる",
+          "source_url": "https://www.inaturalist.org/observations/356813971",
+          "observation_taxon": "Vicia hirsuta",
+          "quality_grade": "research",
+          "observed_on": "2026-04-30"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363348428/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363348428/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/205488059",
+          "observation_taxon": "Vicia hirsuta",
+          "quality_grade": "research",
+          "observed_on": "2024-04-05"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487754234/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/487754234/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/271169910",
+          "observation_taxon": "Vicia hirsuta",
+          "quality_grade": "research",
+          "observed_on": "2025-04-18"
+        }
+      ]
+    },
+    {
+      "id": "lamium_amplexicaule",
+      "japanese_name": "ホトケノザ",
+      "scientific_name": "Lamium amplexicaule",
+      "taxonomy": {
+        "family": "Lamiaceae",
+        "family_ja": "シソ科",
+        "genus": "Lamium",
+        "gbif_usage_key": 2926679,
+        "inat_taxon_id": 55459
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "紅紫色の唇形花。細長い筒状で、上部の葉腋から斜め上に突き出す。",
+        "leaf": "半円形で縁に鈍い鋸歯がある。上部の葉は柄がなく、茎を抱くように段々につく（仏の座）。",
+        "stem": "断面は四角形。",
+        "fruit": "4個の分果。"
+      },
+      "key_feature": "茎を抱く半円形の葉が段々につき、細長い紅紫色の唇形花が出る",
+      "similar_species_diff": [
+        {
+          "species_id": "lamium_purpureum",
+          "name": "ヒメオドリコソウ",
+          "diff": "ヒメオドリコソウは葉が三角状卵形で柄があり、上部の葉が赤紫色を帯びて重なる。"
+        },
+        {
+          "species_id": null,
+          "name": "コオニタビラコ",
+          "diff": "春の七草の「ホトケノザ」はキク科のコオニタビラコで、本種とは別の植物。"
+        }
+      ],
+      "habitat": "畑・道端・田の畦",
+      "flowering_months": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513792146/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/513792146/small.jpg",
+          "license": "CC BY-SA",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "(c) Nick T., some rights reserved (CC BY-SA)",
+          "creator": "Nick T.",
+          "source_url": "https://www.inaturalist.org/observations/285832628",
+          "observation_taxon": "Lamium amplexicaule",
+          "quality_grade": "research",
+          "observed_on": "2025-06-01"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197212665/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/197212665/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/116810807",
+          "observation_taxon": "Lamium amplexicaule",
+          "quality_grade": "research",
+          "observed_on": "2022-05-11"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192116051/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192116051/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/113726630",
+          "observation_taxon": "Lamium amplexicaule",
+          "quality_grade": "research",
+          "observed_on": "2022-04-30"
+        }
+      ]
+    },
+    {
+      "id": "lamium_purpureum",
+      "japanese_name": "ヒメオドリコソウ",
+      "scientific_name": "Lamium purpureum",
+      "taxonomy": {
+        "family": "Lamiaceae",
+        "family_ja": "シソ科",
+        "genus": "Lamium",
+        "gbif_usage_key": 2926682,
+        "inat_taxon_id": 55851
+      },
+      "origin": "帰化（ヨーロッパ原産）",
+      "diagnostic_traits": {
+        "flower": "淡紅紫色の小さな唇形花が、上部の葉の間から出る。",
+        "leaf": "三角状卵形で柄があり、しわが目立つ。上部の葉は赤紫色を帯びて密に重なる。",
+        "stem": "断面は四角形で、毛が多い。",
+        "fruit": "4個の分果。"
+      },
+      "key_feature": "上部の葉が赤紫色を帯びて重なり、葉に柄がある",
+      "similar_species_diff": [
+        {
+          "species_id": "lamium_amplexicaule",
+          "name": "ホトケノザ",
+          "diff": "ホトケノザは上部の葉に柄がなく茎を抱き、花は細長く突き出す。"
+        }
+      ],
+      "habitat": "道端・空き地・畑",
+      "flowering_months": [
+        3,
+        4,
+        5
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367214821/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/367214821/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/207594393",
+          "observation_taxon": "Lamium purpureum",
+          "quality_grade": "research",
+          "observed_on": "2024-04-16"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32718858/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32718858/small.jpeg",
+          "license": "CC0",
+          "license_code": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attribution": "no rights reserved",
+          "creator": "Takashi KOIKE",
+          "source_url": "https://www.inaturalist.org/observations/21167667",
+          "observation_taxon": "Lamium purpureum",
+          "quality_grade": "research",
+          "observed_on": "2019-03-12"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479550378/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/479550378/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) TAKIGAWA Akihito, some rights reserved (CC BY)",
+          "creator": "TAKIGAWA Akihito",
+          "source_url": "https://www.inaturalist.org/observations/266885291",
+          "observation_taxon": "Lamium purpureum",
+          "quality_grade": "research",
+          "observed_on": "2025-03-24"
+        }
+      ]
+    },
+    {
+      "id": "stellaria_media",
+      "japanese_name": "ハコベ（コハコベ）",
+      "scientific_name": "Stellaria media",
+      "taxonomy": {
+        "family": "Caryophyllaceae",
+        "family_ja": "ナデシコ科",
+        "genus": "Stellaria",
+        "gbif_usage_key": 5384604,
+        "inat_taxon_id": 1087592
+      },
+      "origin": "在来（史前帰化とも）",
+      "diagnostic_traits": {
+        "flower": "径6〜7mmの白い5弁花。各花弁が深く2裂するため10弁に見える。",
+        "leaf": "卵形で対生。下部の葉には柄がある。",
+        "stem": "地を這って広がり、片側に1列の毛がある。茎は暗紫色を帯びることが多い。",
+        "fruit": "卵形の蒴果。"
+      },
+      "key_feature": "茎の片側だけに1列に並ぶ毛と、深く2裂する白い花弁",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ミドリハコベ",
+          "diff": "ミドリハコベは茎が緑色で、雄しべが多い（5〜10本）。"
+        },
+        {
+          "species_id": "cerastium_glomeratum",
+          "name": "オランダミミナグサ",
+          "diff": "オランダミミナグサは全体に毛が多く、腺毛で粘る。花弁の切れ込みは浅い。"
+        }
+      ],
+      "habitat": "畑・道端・庭",
+      "flowering_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31515788/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31515788/small.jpg",
+          "license": "CC BY-SA",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "(c) Norio Nomura, some rights reserved (CC BY-SA)",
+          "creator": "Norio Nomura",
+          "source_url": "https://www.inaturalist.org/observations/20409273",
+          "observation_taxon": "Stellaria media",
+          "quality_grade": "research",
+          "observed_on": "2019-02-17"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470236865/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/470236865/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/261713196",
+          "observation_taxon": "Stellaria media",
+          "quality_grade": "research",
+          "observed_on": "2025-02-15"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650524035/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/650524035/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Rainer Breitling, some rights reserved (CC BY)",
+          "creator": "Rainer Breitling",
+          "source_url": "https://www.inaturalist.org/observations/356708197",
+          "observation_taxon": "Stellaria media",
+          "quality_grade": "research",
+          "observed_on": "2026-04-29"
+        }
+      ]
+    },
+    {
+      "id": "cerastium_glomeratum",
+      "japanese_name": "オランダミミナグサ",
+      "scientific_name": "Cerastium glomeratum",
+      "taxonomy": {
+        "family": "Caryophyllaceae",
+        "family_ja": "ナデシコ科",
+        "genus": "Cerastium",
+        "gbif_usage_key": 3085440,
+        "inat_taxon_id": 52973
+      },
+      "origin": "帰化（ヨーロッパ原産）",
+      "diagnostic_traits": {
+        "flower": "白い5弁花で、花弁の先が浅く2裂する。花は枝先に密集し、花柄が短い。",
+        "leaf": "卵形で対生。全体に腺毛と軟毛が多い（ネズミの耳のよう）。",
+        "stem": "直立し、腺毛で粘る。",
+        "fruit": "円筒形の蒴果。"
+      },
+      "key_feature": "全体が毛深く粘り、花が枝先にかたまって咲く",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ミミナグサ",
+          "diff": "在来のミミナグサは茎が暗紫色を帯び、花柄が長く花はまばらにつく。"
+        },
+        {
+          "species_id": "stellaria_media",
+          "name": "ハコベ",
+          "diff": "ハコベは茎の片側に1列の毛がある程度で、全体は毛深くない。"
+        }
+      ],
+      "habitat": "道端・空き地・芝地",
+      "flowering_months": [
+        4,
+        5
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358775913/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/358775913/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/203091056",
+          "observation_taxon": "Cerastium glomeratum",
+          "quality_grade": "research",
+          "observed_on": "2024-03-19"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275480701/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/275480701/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/159447652",
+          "observation_taxon": "Cerastium glomeratum",
+          "quality_grade": "research",
+          "observed_on": "2023-05-03"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637946882/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/637946882/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) thulahn, some rights reserved (CC BY)",
+          "creator": "thulahn",
+          "source_url": "https://www.inaturalist.org/observations/349692845",
+          "observation_taxon": "Cerastium glomeratum",
+          "quality_grade": "research",
+          "observed_on": "2026-04-14"
+        }
+      ]
+    },
+    {
+      "id": "capsella_bursa_pastoris",
+      "japanese_name": "ナズナ",
+      "scientific_name": "Capsella bursa-pastoris",
+      "taxonomy": {
+        "family": "Brassicaceae",
+        "family_ja": "アブラナ科",
+        "genus": "Capsella",
+        "gbif_usage_key": 5375388,
+        "inat_taxon_id": 56121
+      },
+      "origin": "在来（史前帰化とも）",
+      "diagnostic_traits": {
+        "flower": "径約3mmの白い4弁花が総状に咲き上がる。",
+        "leaf": "根生葉は羽状に深く裂けてロゼットになる。茎葉は基部が茎を抱く。",
+        "stem": "直立し、上部で分枝する。",
+        "fruit": "逆三角形（三味線のバチ形）の扁平な短角果。"
+      },
+      "key_feature": "三味線のバチ形（逆三角形）の果実",
+      "similar_species_diff": [
+        {
+          "species_id": "lepidium_virginicum",
+          "name": "マメグンバイナズナ",
+          "diff": "マメグンバイナズナは果実が円形で先端がわずかに凹む（軍配形）。"
+        },
+        {
+          "species_id": "cardamine_occulta",
+          "name": "タネツケバナ",
+          "diff": "タネツケバナは果実が細長い棒状で、葉は羽状複葉。"
+        }
+      ],
+      "habitat": "畑・道端・空き地",
+      "flowering_months": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13531215/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/13531215/small.jpg",
+          "license": "CC BY-SA",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "(c) Norio Nomura, some rights reserved (CC BY-SA)",
+          "creator": "Norio Nomura",
+          "source_url": "https://www.inaturalist.org/observations/9873905",
+          "observation_taxon": "Capsella bursa-pastoris",
+          "quality_grade": "research",
+          "observed_on": "2018-02-16"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458366746/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/458366746/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/255737107",
+          "observation_taxon": "Capsella bursa-pastoris",
+          "quality_grade": "research",
+          "observed_on": "2024-12-20"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475475038/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/475475038/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/264771327",
+          "observation_taxon": "Capsella bursa-pastoris",
+          "quality_grade": "research",
+          "observed_on": "2025-03-10"
+        }
+      ]
+    },
+    {
+      "id": "lepidium_virginicum",
+      "japanese_name": "マメグンバイナズナ",
+      "scientific_name": "Lepidium virginicum",
+      "taxonomy": {
+        "family": "Brassicaceae",
+        "family_ja": "アブラナ科",
+        "genus": "Lepidium",
+        "gbif_usage_key": 5376648,
+        "inat_taxon_id": 77676
+      },
+      "origin": "帰化（北アメリカ原産）",
+      "diagnostic_traits": {
+        "flower": "ごく小さな白い花が総状に多数つく。花弁は小さく、ないこともある。",
+        "leaf": "根生葉は羽状に裂ける。茎葉は倒披針形で鋸歯があり、茎を抱かない。",
+        "stem": "直立し、上部でよく分枝する。",
+        "fruit": "円形で扁平、先端がわずかに凹む（軍配形）。"
+      },
+      "key_feature": "円い軍配形の果実が茎にびっしりつく",
+      "similar_species_diff": [
+        {
+          "species_id": "capsella_bursa_pastoris",
+          "name": "ナズナ",
+          "diff": "ナズナは果実が逆三角形で、茎葉が茎を抱く。"
+        }
+      ],
+      "habitat": "道端・空き地・線路際",
+      "flowering_months": [
+        5,
+        6,
+        7
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/663139681/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/663139681/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/363287147",
+          "observation_taxon": "Lepidium virginicum",
+          "quality_grade": "research",
+          "observed_on": "2026-05-19"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270289692/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270289692/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/156318890",
+          "observation_taxon": "Lepidium virginicum",
+          "quality_grade": "research",
+          "observed_on": "2023-04-23"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270220439/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/270220439/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/156282657",
+          "observation_taxon": "Lepidium virginicum",
+          "quality_grade": "research",
+          "observed_on": "2023-04-23"
+        }
+      ]
+    },
+    {
+      "id": "houttuynia_cordata",
+      "japanese_name": "ドクダミ",
+      "scientific_name": "Houttuynia cordata",
+      "taxonomy": {
+        "family": "Saururaceae",
+        "family_ja": "ドクダミ科",
+        "genus": "Houttuynia",
+        "gbif_usage_key": 5384931,
+        "inat_taxon_id": 157642
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "花びらのように見える白い4枚は総苞片。中央の黄色い穂が、花弁のない小花の集まり。",
+        "leaf": "ハート形で全縁、互生。無毛で、裏面は紫色を帯びることがある。",
+        "stem": "赤みを帯び、地下茎で群生する。",
+        "fruit": "蒴果。"
+      },
+      "key_feature": "白い4枚の総苞片とハート形の葉。全体に独特の強い臭いがある",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ハンゲショウ",
+          "diff": "同じドクダミ科のハンゲショウは、花期に上部の葉の一部が白くなり、花穂は細長く垂れる。"
+        }
+      ],
+      "habitat": "日陰の湿った場所・庭・林縁",
+      "flowering_months": [
+        5,
+        6,
+        7
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314903354/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/314903354/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) TonyT, some rights reserved (CC BY)",
+          "creator": "TonyT",
+          "source_url": "https://www.inaturalist.org/observations/180746254",
+          "observation_taxon": "Houttuynia cordata",
+          "quality_grade": "research",
+          "observed_on": "2023-08-12"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507809073/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/507809073/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) karliatje, some rights reserved (CC BY)",
+          "creator": "karliatje",
+          "source_url": "https://www.inaturalist.org/observations/282639722",
+          "observation_taxon": "Houttuynia cordata",
+          "quality_grade": "research",
+          "observed_on": "2025-05-20"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443726736/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443726736/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/248355360",
+          "observation_taxon": "Houttuynia cordata",
+          "quality_grade": "research",
+          "observed_on": "2024-10-20"
+        }
+      ]
+    },
+    {
+      "id": "artemisia_indica",
+      "japanese_name": "ヨモギ",
+      "scientific_name": "Artemisia indica var. maximowiczii",
+      "taxonomy": {
+        "family": "Asteraceae",
+        "family_ja": "キク科",
+        "genus": "Artemisia",
+        "gbif_usage_key": 3121258,
+        "inat_taxon_id": 464694
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "淡褐色の目立たない小さな頭花が、秋に穂状に多数つく（風媒花）。",
+        "leaf": "羽状に深く裂ける。裏面は白い綿毛が密生して白く見え、揉むと特有の香りがある。",
+        "stem": "直立し、白い毛がある。",
+        "fruit": "小さな痩果（冠毛はない）。"
+      },
+      "key_feature": "葉裏が白い綿毛で覆われ、揉むと特有の香りがする",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "トリカブト類",
+          "diff": "トリカブト類（猛毒）の葉は掌状に裂け、葉裏が白くならず、ヨモギの香りがない。"
+        },
+        {
+          "species_id": null,
+          "name": "ブタクサ",
+          "diff": "ブタクサは葉がより細かく裂け、葉裏が白くならない。"
+        }
+      ],
+      "habitat": "道端・土手・空き地",
+      "flowering_months": [
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": {
+        "lookalikes": [
+          "トリカブト類（猛毒）"
+        ],
+        "distinguishing_points": [
+          "ヨモギは葉裏が白い綿毛で覆われ、揉むと特有の香りがある",
+          "トリカブト類の葉は手のひら状に裂け、葉裏は白くならず、香りがない",
+          "芽吹きの若葉の時期は特に誤認しやすい。香りと葉裏の両方を確認すること"
+        ]
+      },
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35355803/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35355803/small.jpeg",
+          "license": "CC BY-SA",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "(c) harum.koh, some rights reserved (CC BY-SA)",
+          "creator": "harum.koh",
+          "source_url": "https://www.inaturalist.org/observations/22811905",
+          "observation_taxon": "Artemisia indica maximowiczii",
+          "quality_grade": "research",
+          "observed_on": "2019-04-21"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69140130/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69140130/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Yoshimasa Uchiyama, some rights reserved (CC BY)",
+          "creator": "Yoshimasa Uchiyama",
+          "source_url": "https://www.inaturalist.org/observations/43598248",
+          "observation_taxon": "Artemisia indica maximowiczii",
+          "quality_grade": "research",
+          "observed_on": "2020-04-26"
+        },
+        {
+          "source": "Wikimedia Commons",
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Artemisia_princeps1.jpg",
+          "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Artemisia_princeps1.jpg",
+          "license": "CC BY-SA 3.0",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "attribution": "KENPEI / Wikimedia Commons (CC BY-SA 3.0)",
+          "creator": "KENPEI",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Artemisia_princeps1.jpg",
+          "observation_taxon": "Artemisia indica var. maximowiczii",
+          "quality_grade": null,
+          "observed_on": null
+        }
+      ]
+    },
+    {
+      "id": "plantago_asiatica",
+      "japanese_name": "オオバコ",
+      "scientific_name": "Plantago asiatica",
+      "taxonomy": {
+        "family": "Plantaginaceae",
+        "family_ja": "オオバコ科",
+        "genus": "Plantago",
+        "gbif_usage_key": 9118978,
+        "inat_taxon_id": 501675
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "白〜淡緑色の小花が、花茎の上部に穂状に密生する。",
+        "leaf": "根生葉のみ。広卵形で長い葉柄があり、平行に走る太い葉脈が目立つ。",
+        "stem": "地上茎はなく、花茎だけが立つ。葉や花茎を引っ張ると筋が残る。",
+        "fruit": "蒴果。種子は濡れると粘る。"
+      },
+      "key_feature": "平行な太い葉脈が目立つ広卵形の根生葉と、穂状の花序",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ヘラオオバコ",
+          "diff": "ヘラオオバコは葉が細長いへら形で、穂が短く白い雄しべが輪状に目立つ。"
+        }
+      ],
+      "habitat": "踏みつけの多い道端・グラウンド・駐車場",
+      "flowering_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296683906/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/296683906/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/171004496",
+          "observation_taxon": "Plantago asiatica",
+          "quality_grade": "research",
+          "observed_on": "2023-07-01"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763898631/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/763898631/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/414908124",
+          "observation_taxon": "Plantago asiatica",
+          "quality_grade": "research",
+          "observed_on": "2026-11-15"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443074642/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443074642/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) carex1002, some rights reserved (CC BY)",
+          "creator": "carex1002",
+          "source_url": "https://www.inaturalist.org/observations/248018304",
+          "observation_taxon": "Plantago asiatica",
+          "quality_grade": "research",
+          "observed_on": "2024-10-19"
+        }
+      ]
+    },
+    {
+      "id": "commelina_communis",
+      "japanese_name": "ツユクサ",
+      "scientific_name": "Commelina communis",
+      "taxonomy": {
+        "family": "Commelinaceae",
+        "family_ja": "ツユクサ科",
+        "genus": "Commelina",
+        "gbif_usage_key": 2764179,
+        "inat_taxon_id": 52927
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "鮮やかな青い大きな花弁2枚と、白い小さな花弁1枚。二つ折りの苞に包まれ、朝咲いて昼にしぼむ。",
+        "leaf": "卵状披針形で、基部は鞘となって茎を包む。",
+        "stem": "下部は地を這い、節から根を出す。",
+        "fruit": "蒴果。"
+      },
+      "key_feature": "二つ折りの苞から出る、青い2枚の花弁",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "マルバツユクサ",
+          "diff": "マルバツユクサは葉の縁が波打ち、苞が漏斗状でやや小型。"
+        }
+      ],
+      "habitat": "道端・畑の縁・湿り気のある草地",
+      "flowering_months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575317513/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/575317513/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/318331231",
+          "observation_taxon": "Commelina communis",
+          "quality_grade": "research",
+          "observed_on": "2025-10-03"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682501641/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/682501641/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Jhonatan Matheus, some rights reserved (CC BY)",
+          "creator": "Jhonatan Matheus",
+          "source_url": "https://www.inaturalist.org/observations/373450948",
+          "observation_taxon": "Commelina communis",
+          "quality_grade": "research",
+          "observed_on": "2026-06-20"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714356636/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714356636/small.jpg",
+          "license": "CC0",
+          "license_code": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attribution": "no rights reserved",
+          "creator": "Yamil J.R",
+          "source_url": "https://www.inaturalist.org/observations/389869968",
+          "observation_taxon": "Commelina communis",
+          "quality_grade": "research",
+          "observed_on": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "id": "trifolium_repens",
+      "japanese_name": "シロツメクサ",
+      "scientific_name": "Trifolium repens",
+      "taxonomy": {
+        "family": "Fabaceae",
+        "family_ja": "マメ科",
+        "genus": "Trifolium",
+        "gbif_usage_key": 5358748,
+        "inat_taxon_id": 55745
+      },
+      "origin": "帰化（ヨーロッパ原産）",
+      "diagnostic_traits": {
+        "flower": "白い小さな蝶形花が球状に集まる。花序は長い花柄の先につく。",
+        "leaf": "小葉3枚。小葉は丸〜楕円形で、白いV字形の斑紋が入ることが多い。",
+        "stem": "地を這い、節から根を出す。無毛。",
+        "fruit": "豆果は枯れた花の中に包まれる。"
+      },
+      "key_feature": "地を這う茎と、長い花柄の先の白い球状の花序",
+      "similar_species_diff": [
+        {
+          "species_id": "trifolium_pratense",
+          "name": "アカツメクサ",
+          "diff": "アカツメクサは花が紅紫色で、茎が立ち上がり、花序の直下に葉がある。"
+        },
+        {
+          "species_id": "oxalis_corniculata",
+          "name": "カタバミ",
+          "diff": "カタバミの小葉はハート形で、花は黄色い5弁。"
+        }
+      ],
+      "habitat": "芝地・公園・道端",
+      "flowering_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725073680/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/725073680/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 村山史世　（Fumiyo MURAYAMA), some rights reserved (CC BY)",
+          "creator": "村山史世　（Fumiyo MURAYAMA)",
+          "source_url": "https://www.inaturalist.org/observations/395434816",
+          "observation_taxon": "Trifolium repens",
+          "quality_grade": "research",
+          "observed_on": "2026-08-29"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192109124/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/192109124/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/113726322",
+          "observation_taxon": "Trifolium repens",
+          "quality_grade": "research",
+          "observed_on": "2022-04-30"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706521693/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/706521693/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Timur Kalininsky, some rights reserved (CC BY)",
+          "creator": "Timur Kalininsky",
+          "source_url": "https://www.inaturalist.org/observations/385901956",
+          "observation_taxon": "Trifolium repens",
+          "quality_grade": "research",
+          "observed_on": "2026-07-20"
+        }
+      ]
+    },
+    {
+      "id": "trifolium_pratense",
+      "japanese_name": "アカツメクサ",
+      "scientific_name": "Trifolium pratense",
+      "taxonomy": {
+        "family": "Fabaceae",
+        "family_ja": "マメ科",
+        "genus": "Trifolium",
+        "gbif_usage_key": 8324121,
+        "inat_taxon_id": 51875
+      },
+      "origin": "帰化（ヨーロッパ原産）",
+      "diagnostic_traits": {
+        "flower": "紅紫色の蝶形花が球状に集まる。花序の直下に葉がつく。",
+        "leaf": "小葉3枚。白い斑紋が入り、毛がある。",
+        "stem": "直立〜斜上し、毛がある。",
+        "fruit": "豆果。"
+      },
+      "key_feature": "紅紫色の球状花序の直下に葉がつく",
+      "similar_species_diff": [
+        {
+          "species_id": "trifolium_repens",
+          "name": "シロツメクサ",
+          "diff": "シロツメクサは花が白く、茎が地を這い、花序は長い花柄の先につく。"
+        }
+      ],
+      "habitat": "牧草地・土手・道端",
+      "flowering_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540055151/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/540055151/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/299756401",
+          "observation_taxon": "Trifolium pratense",
+          "quality_grade": "research",
+          "observed_on": "2025-07-21"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554837760/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/554837760/small.jpg",
+          "license": "CC0",
+          "license_code": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attribution": "no rights reserved",
+          "creator": "Luka S. (someplant)",
+          "source_url": "https://www.inaturalist.org/observations/307596143",
+          "observation_taxon": "Trifolium pratense",
+          "quality_grade": "research",
+          "observed_on": "2025-08-12"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757792173/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/757792173/small.jpg",
+          "license": "CC0",
+          "license_code": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attribution": "no rights reserved",
+          "creator": "Wren L.",
+          "source_url": "https://www.inaturalist.org/observations/411885886",
+          "observation_taxon": "Trifolium pratense",
+          "quality_grade": "research",
+          "observed_on": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "id": "causonis_japonica",
+      "japanese_name": "ヤブガラシ",
+      "scientific_name": "Causonis japonica",
+      "taxonomy": {
+        "family": "Vitaceae",
+        "family_ja": "ブドウ科",
+        "genus": "Causonis",
+        "gbif_usage_key": 4055350,
+        "inat_taxon_id": 795186
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "緑色の小さな4弁花が、平らな集散花序につく。花盤が橙色〜桃色で目立つ。",
+        "leaf": "小葉5枚が鳥の足のように並ぶ（鳥足状複葉）。",
+        "stem": "つる性で、葉と対生する巻きひげでほかの植物に絡む。",
+        "fruit": "本州では結実しにくい（二倍体型は球形の液果）。"
+      },
+      "key_feature": "鳥足状の5小葉と巻きひげ、橙色の花盤",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ノブドウ",
+          "diff": "ノブドウは葉が単葉で3〜5裂し、秋に色とりどりの果実をつける。"
+        },
+        {
+          "species_id": null,
+          "name": "ツタ",
+          "diff": "ツタは吸盤のある巻きひげで壁に張りつき、葉は単葉〜3小葉。"
+        }
+      ],
+      "habitat": "藪・生け垣・空き地・道端のフェンス",
+      "flowering_months": [
+        6,
+        7,
+        8
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448868945/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448868945/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/250923047",
+          "observation_taxon": "Causonis japonica",
+          "quality_grade": "research",
+          "observed_on": "2024-11-08"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448340661/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/448340661/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/250657311",
+          "observation_taxon": "Causonis japonica",
+          "quality_grade": "research",
+          "observed_on": "2024-11-06"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452717589/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/452717589/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 黃美滿, some rights reserved (CC BY)",
+          "creator": "黃美滿",
+          "source_url": "https://www.inaturalist.org/observations/252871155",
+          "observation_taxon": "Causonis japonica",
+          "quality_grade": "research",
+          "observed_on": "2024-11-24"
+        }
+      ]
+    },
+    {
+      "id": "persicaria_longiseta",
+      "japanese_name": "イヌタデ",
+      "scientific_name": "Persicaria longiseta",
+      "taxonomy": {
+        "family": "Polygonaceae",
+        "family_ja": "タデ科",
+        "genus": "Persicaria",
+        "gbif_usage_key": 4034537,
+        "inat_taxon_id": 143803
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "紅色の小花が穂状に密生する（赤まんま）。花弁はなく、花被が色づく。",
+        "leaf": "披針形。托葉鞘の縁に長い毛がある。",
+        "stem": "赤みを帯び、節がふくらむ。",
+        "fruit": "黒く光沢のある痩果。"
+      },
+      "key_feature": "紅色の小花が密についた穂と、托葉鞘の縁の長い毛",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ハナタデ",
+          "diff": "ハナタデは穂がまばらで細く、日陰に多い。"
+        },
+        {
+          "species_id": null,
+          "name": "オオイヌタデ",
+          "diff": "オオイヌタデは大型で、穂が垂れ下がり、托葉鞘の縁の毛が短いかない。"
+        }
+      ],
+      "habitat": "道端・畑・空き地",
+      "flowering_months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1175328/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1175328/small.jpg",
+          "license": "CC BY-SA",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "(c) harum.koh, some rights reserved (CC BY-SA)",
+          "creator": "harum.koh",
+          "source_url": "https://www.inaturalist.org/observations/919857",
+          "observation_taxon": "Persicaria longiseta",
+          "quality_grade": "research",
+          "observed_on": "2014-10-11"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434429110/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/434429110/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/243621205",
+          "observation_taxon": "Persicaria longiseta",
+          "quality_grade": "research",
+          "observed_on": "2024-09-23"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443935662/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443935662/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) りなべる, some rights reserved (CC BY)",
+          "creator": "りなべる",
+          "source_url": "https://www.inaturalist.org/observations/248452158",
+          "observation_taxon": "Persicaria longiseta",
+          "quality_grade": "research",
+          "observed_on": "2024-10-19"
+        }
+      ]
+    },
+    {
+      "id": "cardamine_occulta",
+      "japanese_name": "タネツケバナ",
+      "scientific_name": "Cardamine occulta",
+      "taxonomy": {
+        "family": "Brassicaceae",
+        "family_ja": "アブラナ科",
+        "genus": "Cardamine",
+        "gbif_usage_key": 3690997,
+        "inat_taxon_id": 545305
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "径3〜4mmの白い4弁花。",
+        "leaf": "羽状複葉で、頂小葉がやや大きい。",
+        "stem": "下部は暗紫色を帯び、毛がある。",
+        "fruit": "細長い棒状の長角果。熟すと弾けて種子を飛ばす。"
+      },
+      "key_feature": "羽状複葉と、細長い棒状の果実",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ミチタネツケバナ",
+          "diff": "ミチタネツケバナはロゼットが目立ち、茎の毛が少なく、乾いた道端に多い。"
+        },
+        {
+          "species_id": "capsella_bursa_pastoris",
+          "name": "ナズナ",
+          "diff": "ナズナは果実が逆三角形で、葉は羽状に裂ける単葉。"
+        }
+      ],
+      "habitat": "田んぼ・湿った畑・水路沿い",
+      "flowering_months": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507103/medium.JPG",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1507103/small.JPG",
+          "license": "CC BY-SA",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "(c) harum.koh, some rights reserved (CC BY-SA)",
+          "creator": "harum.koh",
+          "source_url": "https://www.inaturalist.org/observations/1192745",
+          "observation_taxon": "Cardamine occulta",
+          "quality_grade": "research",
+          "observed_on": "2015-01-25"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363656000/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/363656000/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/205652311",
+          "observation_taxon": "Cardamine occulta",
+          "quality_grade": "research",
+          "observed_on": "2024-04-06"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359915232/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/359915232/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Marco Mussita, some rights reserved (CC BY)",
+          "creator": "Marco Mussita",
+          "source_url": "https://www.inaturalist.org/observations/203693092",
+          "observation_taxon": "Cardamine occulta",
+          "quality_grade": "research",
+          "observed_on": "2024-03-24"
+        }
+      ]
+    },
+    {
+      "id": "oenanthe_javanica",
+      "japanese_name": "セリ",
+      "scientific_name": "Oenanthe javanica",
+      "taxonomy": {
+        "family": "Apiaceae",
+        "family_ja": "セリ科",
+        "genus": "Oenanthe",
+        "gbif_usage_key": 5371886,
+        "inat_taxon_id": 359175
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "白い小花が複散形花序（傘状）につく。",
+        "leaf": "1〜2回羽状複葉で、小葉は卵形で鋸歯がある。",
+        "stem": "中空。匍匐枝を伸ばして広がる。",
+        "fruit": "楕円形の分果。"
+      },
+      "key_feature": "羽状複葉と特有の芳香。匍匐枝で群生する",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "ドクゼリ",
+          "diff": "ドクゼリ（猛毒）は高さ1m近くになる大型で、太い緑色の地下茎に竹のような節と中空の部屋がある。"
+        },
+        {
+          "species_id": null,
+          "name": "キツネノボタン",
+          "diff": "キツネノボタン（有毒）は3出複葉で、花は黄色い5弁花。"
+        }
+      ],
+      "habitat": "水田・湿地・小川の縁",
+      "flowering_months": [
+        7,
+        8
+      ],
+      "caution_toxic_lookalike": {
+        "lookalikes": [
+          "ドクゼリ（猛毒）",
+          "ドクニンジン（猛毒）",
+          "キツネノボタン（有毒）"
+        ],
+        "distinguishing_points": [
+          "ドクゼリは大型で、地下茎が太く緑色で、竹のような節と中空の部屋がある",
+          "セリは小型で匍匐枝で増え、独特の芳香がある",
+          "同じ水辺に混生することがある。根元まで確認できない場合は絶対に採取しない"
+        ]
+      },
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643237495/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/643237495/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/352422985",
+          "observation_taxon": "Oenanthe javanica",
+          "quality_grade": "research",
+          "observed_on": "2026-04-24"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714939259/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/714939259/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/390253719",
+          "observation_taxon": "Oenanthe javanica",
+          "quality_grade": "research",
+          "observed_on": "2026-08-11"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110678051/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110678051/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Takaaki Hattori, some rights reserved (CC BY)",
+          "creator": "Takaaki Hattori",
+          "source_url": "https://www.inaturalist.org/observations/68364405",
+          "observation_taxon": "Oenanthe javanica",
+          "quality_grade": "research",
+          "observed_on": "2021-01-20"
+        }
+      ]
+    },
+    {
+      "id": "allium_macrostemon",
+      "japanese_name": "ノビル",
+      "scientific_name": "Allium macrostemon",
+      "taxonomy": {
+        "family": "Amaryllidaceae",
+        "family_ja": "ヒガンバナ科",
+        "genus": "Allium",
+        "gbif_usage_key": 2857455,
+        "inat_taxon_id": 627160
+      },
+      "origin": "在来（史前帰化とも）",
+      "diagnostic_traits": {
+        "flower": "白〜淡紅紫色の小花が散形につく。花序にはむかご（珠芽）が多く混じる。",
+        "leaf": "細長い線形で、断面は三日月形で中空。",
+        "stem": "地下に白い球形の鱗茎がある。",
+        "fruit": "結実は少なく、むかごで増える。"
+      },
+      "key_feature": "細長い中空の葉と、傷つけたときのネギ臭",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "スイセン",
+          "diff": "スイセン（有毒）の葉は平たく幅広で、傷つけてもネギ臭がない。"
+        },
+        {
+          "species_id": null,
+          "name": "ヒガンバナ",
+          "diff": "ヒガンバナ（有毒）の葉は秋〜冬に出て、幅が広く中央に白っぽい筋がある。"
+        }
+      ],
+      "habitat": "土手・畑の縁・道端の草地",
+      "flowering_months": [
+        5,
+        6
+      ],
+      "caution_toxic_lookalike": {
+        "lookalikes": [
+          "スイセン（有毒）",
+          "タマスダレ（有毒）",
+          "ヒガンバナ（有毒）"
+        ],
+        "distinguishing_points": [
+          "ノビルは葉や鱗茎を傷つけるとネギ・ニラのような匂いがする（無臭なら絶対に食べない）",
+          "スイセンの葉は平たく幅広で、匂いがない",
+          "ヒガンバナの葉は秋〜冬に出て幅が広く、中央に白っぽい筋がある"
+        ]
+      },
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506562754/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/506562754/small.jpg",
+          "license": "CC BY-SA",
+          "license_code": "cc-by-sa",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "(c) Nick T., some rights reserved (CC BY-SA)",
+          "creator": "Nick T.",
+          "source_url": "https://www.inaturalist.org/observations/281972689",
+          "observation_taxon": "Allium macrostemon",
+          "quality_grade": "research",
+          "observed_on": "2025-05-18"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529109294/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/529109294/small.jpg",
+          "license": "CC0",
+          "license_code": "cc0",
+          "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "attribution": "no rights reserved",
+          "creator": "Mason Brock",
+          "source_url": "https://www.inaturalist.org/observations/293977628",
+          "observation_taxon": "Allium macrostemon",
+          "quality_grade": "research",
+          "observed_on": "2025-05-14"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656390444/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656390444/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/359741331",
+          "observation_taxon": "Allium macrostemon",
+          "quality_grade": "research",
+          "observed_on": "2026-05-09"
+        }
+      ]
+    },
+    {
+      "id": "geranium_thunbergii",
+      "japanese_name": "ゲンノショウコ",
+      "scientific_name": "Geranium thunbergii",
+      "taxonomy": {
+        "family": "Geraniaceae",
+        "family_ja": "フウロソウ科",
+        "genus": "Geranium",
+        "gbif_usage_key": 2891266,
+        "inat_taxon_id": 163266
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "径1〜1.5cmの5弁花。東日本では白、西日本では紅紫色が多い。",
+        "leaf": "手のひら状に3〜5深裂し、裂片の先は丸みを帯びる。暗紫色の斑点が出ることがある。",
+        "stem": "毛が多く、地を這うように広がる。",
+        "fruit": "熟すと5つの裂片が巻き上がり、神輿の屋根のような形になる。"
+      },
+      "key_feature": "手のひら状に裂けた毛の多い葉と、熟して巻き上がる果実",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "トリカブト類",
+          "diff": "トリカブト類（猛毒）の葉は切れ込みが深く鋭く、光沢があり毛が少ない。"
+        },
+        {
+          "species_id": null,
+          "name": "キツネノボタン・ウマノアシガタ",
+          "diff": "キツネノボタン・ウマノアシガタ（有毒）は花が黄色く光沢のある5弁花。"
+        }
+      ],
+      "habitat": "道端・土手・山野の草地",
+      "flowering_months": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": {
+        "lookalikes": [
+          "トリカブト類（猛毒）",
+          "キツネノボタン（有毒）",
+          "ウマノアシガタ（有毒）"
+        ],
+        "distinguishing_points": [
+          "花のない時期の若葉は特に区別が難しい",
+          "ゲンノショウコは茎や葉柄に毛が多く、葉の裂片の先が丸い",
+          "キツネノボタン・ウマノアシガタは黄色い光沢のある花をつける"
+        ]
+      },
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656505334/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/656505334/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) Saryu Mae 前 朝琉, some rights reserved (CC BY)",
+          "creator": "Saryu Mae 前 朝琉",
+          "source_url": "https://www.inaturalist.org/observations/359813609",
+          "observation_taxon": "Geranium thunbergii",
+          "quality_grade": "research",
+          "observed_on": "2026-04-21"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153595803/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/153595803/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) ITÔ, Hiroki, some rights reserved (CC BY)",
+          "creator": "ITÔ, Hiroki",
+          "source_url": "https://www.inaturalist.org/observations/92736642",
+          "observation_taxon": "Geranium thunbergii",
+          "quality_grade": "research",
+          "observed_on": "2021-08-28"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739297389/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/739297389/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) りなべる, some rights reserved (CC BY)",
+          "creator": "りなべる",
+          "source_url": "https://www.inaturalist.org/observations/402698044",
+          "observation_taxon": "Geranium thunbergii",
+          "quality_grade": "research",
+          "observed_on": "2026-09-19"
+        }
+      ]
+    },
+    {
+      "id": "youngia_japonica",
+      "japanese_name": "オニタビラコ",
+      "scientific_name": "Youngia japonica",
+      "taxonomy": {
+        "family": "Asteraceae",
+        "family_ja": "キク科",
+        "genus": "Youngia",
+        "gbif_usage_key": 5387974,
+        "inat_taxon_id": 127066
+      },
+      "origin": "在来",
+      "diagnostic_traits": {
+        "flower": "径7〜8mmの小さな黄色い頭花が、茎の先に多数集まる。総苞は圧着する。",
+        "leaf": "根生葉は羽状に裂けてロゼットになり、柔らかい毛がある。",
+        "stem": "直立して上部で分枝する。茎葉はほとんどない。",
+        "fruit": "冠毛のある小さな痩果。"
+      },
+      "key_feature": "ロゼットから立つ茎の先に、小さな黄色い頭花が多数つく",
+      "similar_species_diff": [
+        {
+          "species_id": "taraxacum_officinale",
+          "name": "タンポポ類",
+          "diff": "タンポポ類は花茎1本に大きな頭花が1個だけつく。"
+        },
+        {
+          "species_id": null,
+          "name": "コオニタビラコ",
+          "diff": "コオニタビラコ（春の七草のホトケノザ）は田に生え、茎が地を這い、頭花はまばら。"
+        }
+      ],
+      "habitat": "道端・庭・空き地",
+      "flowering_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500491784/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/500491784/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/278729932",
+          "observation_taxon": "Youngia japonica",
+          "quality_grade": "research",
+          "observed_on": "2025-04-28"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36886978/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/36886978/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) seanbonner, some rights reserved (CC BY)",
+          "creator": "seanbonner",
+          "source_url": "https://www.inaturalist.org/observations/23838400",
+          "observation_taxon": "Youngia japonica",
+          "quality_grade": "research",
+          "observed_on": "2019-04-29"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491166145/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/491166145/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) mami_t_t, some rights reserved (CC BY)",
+          "creator": "mami_t_t",
+          "source_url": "https://www.inaturalist.org/observations/273035772",
+          "observation_taxon": "Youngia japonica",
+          "quality_grade": "research",
+          "observed_on": "2025-04-25"
+        }
+      ]
+    },
+    {
+      "id": "sonchus_oleraceus",
+      "japanese_name": "ノゲシ",
+      "scientific_name": "Sonchus oleraceus",
+      "taxonomy": {
+        "family": "Asteraceae",
+        "family_ja": "キク科",
+        "genus": "Sonchus",
+        "gbif_usage_key": 8228544,
+        "inat_taxon_id": 53294
+      },
+      "origin": "在来（史前帰化とも）",
+      "diagnostic_traits": {
+        "flower": "径約2cmの黄色い頭花。総苞は圧着する。",
+        "leaf": "羽状に裂ける。基部は尖った耳状になって茎を抱く。縁のトゲは柔らかい。",
+        "stem": "中空で無毛。切ると白い乳液が出る。",
+        "fruit": "冠毛のある痩果。"
+      },
+      "key_feature": "茎を抱く葉の基部が尖った耳状になり、トゲが柔らかい",
+      "similar_species_diff": [
+        {
+          "species_id": null,
+          "name": "オニノゲシ",
+          "diff": "オニノゲシは葉のトゲが硬く、触ると痛い。葉の基部の耳は丸い。"
+        },
+        {
+          "species_id": "taraxacum_officinale",
+          "name": "タンポポ類",
+          "diff": "タンポポ類は茎に葉がなく、花茎1本に頭花1個。"
+        }
+      ],
+      "habitat": "道端・畑・空き地",
+      "flowering_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "caution_toxic_lookalike": null,
+      "reference_photos": [
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431063201/medium.jpeg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/431063201/small.jpeg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) WATANABE Hitoshi 渡辺仁, some rights reserved (CC BY)",
+          "creator": "WATANABE Hitoshi 渡辺仁",
+          "source_url": "https://www.inaturalist.org/observations/241839094",
+          "observation_taxon": "Sonchus oleraceus",
+          "quality_grade": "research",
+          "observed_on": "2024-09-15"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/281600167/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/281600167/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) donwerth-chikamatsu, some rights reserved (CC BY)",
+          "creator": "donwerth-chikamatsu",
+          "source_url": "https://www.inaturalist.org/observations/162845852",
+          "observation_taxon": "Sonchus oleraceus",
+          "quality_grade": "research",
+          "observed_on": "2023-05-20"
+        },
+        {
+          "source": "iNaturalist",
+          "image_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186974506/medium.jpg",
+          "thumbnail_url": "https://inaturalist-open-data.s3.amazonaws.com/photos/186974506/small.jpg",
+          "license": "CC BY",
+          "license_code": "cc-by",
+          "license_url": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "(c) 岸本年郎, some rights reserved (CC BY)",
+          "creator": "岸本年郎",
+          "source_url": "https://www.inaturalist.org/observations/110802492",
+          "observation_taxon": "Sonchus oleraceus",
+          "quality_grade": "research",
+          "observed_on": "2022-04-09"
+        }
+      ]
+    }
+  ]
+}
