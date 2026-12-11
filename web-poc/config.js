@@ -13,8 +13,8 @@
  *   VLM の API キーはここに絶対に書かないでください（Worker の Secret にのみ保存）。
  */
 export const APP_CONFIG = Object.freeze({
-  vlmEndpoint: '',
-  appClientToken: '',
+  vlmEndpoint: 'https://plant-vlm-proxy.yama-testlab.workers.dev/api/analyze-trait',
+  appClientToken: '572010b1affd06c56140c692dd369b50a378cc27',
 
   // 推論パラメータ
   maxTurns: 4,               // 最大観測回数

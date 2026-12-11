@@ -6,13 +6,12 @@
   <!--
     Content Security Policy（ワイルドカードなし）
       connect-src : 自サイト（参照データ JSON）と、自前の Cloudflare Workers VLM プロキシのみ。
-                    ★ Worker をデプロイしたら下の https://plant-vlm-proxy.example.workers.dev を
-                      自分の Worker のオリジンに置き換え、config.js の vlmEndpoint も設定すること。
+                    Worker を変えるときは、下の connect-src と config.js の vlmEndpoint を両方書き換えること。
       img-src     : 自サイト・撮影画像(blob:)・参照写真のオープン画像ホスト 3 つのみ。
       script-src  : 自サイトのモジュールのみ（インラインスクリプト・eval 不可）。
   -->
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://inaturalist-open-data.s3.amazonaws.com https://static.inaturalist.org https://upload.wikimedia.org; media-src 'self' blob: mediastream:; connect-src 'self' https://plant-vlm-proxy.example.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'">
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://inaturalist-open-data.s3.amazonaws.com https://static.inaturalist.org https://upload.wikimedia.org; media-src 'self' blob: mediastream:; connect-src 'self' https://plant-vlm-proxy.yama-testlab.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#000000">
   <title>Plant Scanner PoC</title>

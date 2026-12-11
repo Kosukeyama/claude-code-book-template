@@ -8,7 +8,7 @@ workers_dev = true
 [vars]
 # 許可するフロントエンドのオリジン（パスは含めない）。複数ならカンマ区切り。
 # 例: "https://your-github-username.github.io,http://localhost:8000"
-ALLOWED_ORIGIN = "https://your-github-username.github.io"
+ALLOWED_ORIGIN = "https://kosukeyama.github.io"
 # 使用する Gemini モデル（軽量・低コストなもの）。利用可能なモデル名は Google AI Studio で確認すること。
 GEMINI_MODEL = "gemini-2.5-flash"
 # RATE_LIMITER バインディングが無い場合の、isolate ごとの簡易レート制限（1 分あたり / IP）
