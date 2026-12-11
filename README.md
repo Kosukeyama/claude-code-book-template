@@ -91,6 +91,8 @@ npx wrangler deploy                         # → https://plant-vlm-proxy.<サ�
   2. `wrangler.toml` のコメントを外して Rate Limiting バインディングを有効にする（全 isolate 共通で効く）
   3. Google Cloud 側で API の割り当て上限や予算アラートを設定する
 
+**PC が無い場合:** スマホのブラウザだけで設定できます。手順は [`worker/SETUP_MOBILE.md`](worker/SETUP_MOBILE.md) を参照してください。そこでは、1 ファイルにまとめた `worker/dist/worker.js` を Cloudflare ダッシュボードに貼り付けます。`worker/src` を変更したら `npm run bundle:worker` で作り直してください（古いままだとテストが失敗します）。
+
 ## 3. フロントエンドを Worker に接続する
 
 1. `web-poc/config.js` を開き、`vlmEndpoint` に `https://plant-vlm-proxy.<サブドメイン>.workers.dev/api/analyze-trait` を、`appClientToken` に Worker と同じトークンを設定します。

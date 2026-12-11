@@ -10,6 +10,7 @@
     "test": "node --test \"tests/*.test.mjs\"",
     "check": "node scripts/check_syntax.mjs",
     "build:dataset": "node scripts/build_reference_dataset.mjs",
-    "build:dataset:offline": "node scripts/build_reference_dataset.mjs --offline"
+    "build:dataset:offline": "node scripts/build_reference_dataset.mjs --offline",
+    "bundle:worker": "node scripts/bundle_worker.mjs"
   }
 }
