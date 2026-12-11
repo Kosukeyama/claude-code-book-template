@@ -16,6 +16,9 @@ export const APP_CONFIG = Object.freeze({
   vlmEndpoint: 'https://plant-vlm-proxy.yama-testlab.workers.dev/api/analyze-trait',
   appClientToken: '572010b1affd06c56140c692dd369b50a378cc27',
 
+  // true: ピントと角度の条件を 0.5 秒保つと自動で撮影 / false: シャッターボタンでのみ撮影
+  autoCapture: false,
+
   // 推論パラメータ
   maxTurns: 4,               // 最大観測回数
   confidenceThreshold: 0.85, // これ以上の事後確率で 1 種に断定

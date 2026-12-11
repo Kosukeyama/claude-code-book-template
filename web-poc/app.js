@@ -7,7 +7,7 @@
  *   engine.js      … 対話型同定エンジン（EIG でアクション選択 → 撮影 / 質問 → 更新 → 終了判定）
  *   vlm-client.js  … Cloudflare Workers VLM プロキシのクライアント（応答のスキーマ検証付き）
  *   sensors.js     … カメラ・姿勢センサー・ピント評価
- *   app.js         … 画面・状態管理・自動撮影判定（このファイル）
+ *   app.js         … 画面・状態管理・撮影判定（このファイル）
  *
  * セキュリティ方針:
  *   - DOM 出力は textContent と createElement のみ（innerHTML 不使用）
@@ -524,7 +524,8 @@ async function analyzeFrame() {
   }
   const allOK = m.isSharp && m.isAngleOK;
 
-  if (state.armed && allOK) {
+  // 自動撮影が無効なら保持タイマーは使わない（枠の色とヒントで「撮りどき」だけを知らせる）
+  if (APP_CONFIG.autoCapture && state.armed && allOK) {
     if (state.holdStart == null) {
       state.holdStart = now;
       feedbackTick();
@@ -536,7 +537,7 @@ async function analyzeFrame() {
   state.metrics = m;
   render();
 
-  const autoTrigger = m.holdProgress >= 1 && raw >= threshold * CONFIG.autoTriggerRawRatio;
+  const autoTrigger = APP_CONFIG.autoCapture && m.holdProgress >= 1 && raw >= threshold * CONFIG.autoTriggerRawRatio;
   if (state.armed && (state.manualRequested || autoTrigger)) {
     await capture({ isManual: state.manualRequested && !autoTrigger, metrics: m });
   }
@@ -681,7 +682,7 @@ function hintText(m) {
       : 'カメラをもう少し下に向けてください ↓';
   }
   if (!m.isSharp) return step.preferMacroCamera ? '近づいて、ピントが合うまで静止してください' : 'ピントが合うまで静止してください';
-  return 'そのままキープ…';
+  return APP_CONFIG.autoCapture ? 'そのままキープ…' : '撮りどきです。シャッターを押してください';
 }
 
 function renderDebug(m) {
