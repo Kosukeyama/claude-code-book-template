@@ -209,3 +209,12 @@ test('未知のパス・メソッド', async () => {
   assert.equal((await worker.fetch(req({ path: '/', method: 'GET', body: null }), ENV)).status, 404);
   assert.equal((await worker.fetch(req({ method: 'GET', body: null }), ENV)).status, 405);
 });
+
+test('Secret に貼り付け時の空白・改行・引用符が混ざっていても認証でき、別の値は拒否する', async () => {
+  for (const stored of [` ${TOKEN}\n`, `"${TOKEN}"`, `${TOKEN}\r\n`]) {
+    const res = await worker.fetch(req(), { ...ENV, APP_CLIENT_TOKEN: stored });
+    assert.equal(res.status, 200, JSON.stringify(stored));
+  }
+  const bad = await worker.fetch(req(), { ...ENV, APP_CLIENT_TOKEN: `${TOKEN}x` });
+  assert.equal(bad.status, 401);
+});

@@ -279,7 +279,9 @@ export async function handleRequest(request, env) {
   }
 
   const token = request.headers.get('X-App-Token') || '';
-  if (!(await tokensEqual(token, env.APP_CLIENT_TOKEN))) return json({ error: 'unauthorized' }, 401, cors);
+  // ダッシュボードへのコピー＆ペーストで紛れ込みやすい前後の空白・改行・引用符は無視する
+  const expected = String(env.APP_CLIENT_TOKEN).trim().replace(/^["']|["']$/g, '');
+  if (!(await tokensEqual(token.trim(), expected))) return json({ error: 'unauthorized' }, 401, cors);
 
   if (!(await checkRateLimit(request, env))) return json({ error: 'rate_limited' }, 429, { ...cors, 'Retry-After': '60' });
 
