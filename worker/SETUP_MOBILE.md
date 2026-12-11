@@ -43,11 +43,9 @@ API キーは必ず **Secret** を選んでください。登録したら **デ�
 
 ## 4. 動作確認
 Safari で `https://plant-vlm-proxy.<サブドメイン>.workers.dev/api/analyze-trait` を開きます。
-次のようなエラーの JSON が返れば、Worker は動いています。ブラウザで開いた場合、オリジンやトークンが無いので拒否されるのが正常です。
-- `{"error":"method_not_allowed"}`
-- `{"error":"forbidden_origin"}`
+`{"error":"method_not_allowed"}` と表示されれば、コードは正しくデプロイされています。ブラウザで開くと GET になり、Worker は POST しか受け付けないため、これが正常な応答です。
 
-`{"error":"server_misconfigured"}` が出たときは、手順 3 の登録漏れか、名前の打ち間違いがあります。
+変数とシークレットの登録が正しいかどうかは、アプリから実際に AI 判定を呼んだときにわかります。登録漏れや名前の打ち間違いがあると、Worker は `server_not_configured` を返します。このときアプリは自動で手動回答モードに切り替わり、エラーの理由を画面に表示します。
 
 ## 5. アプリと接続する
 Worker の URL を伝えてもらえれば、こちらで次の 2 か所を書き換えます。
